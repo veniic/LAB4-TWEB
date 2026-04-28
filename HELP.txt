@@ -1,0 +1,8 @@
+primu pas :
+
+ cd C:\Users\dev\Desktop\lab4_romania_cgi\lab4_site
+python -m http.server --cgi 8080
+
+al doilea pas : 
+
+Apoi deschizi în browser: http://localhost:8080/contact.html
